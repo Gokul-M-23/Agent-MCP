@@ -1,6 +1,6 @@
 # Meeting Room Booking Assistant
 
-An AI-powered meeting room booking assistant built in Python using **NVIDIA NIM** (`meta/llama-3.3-70b-instruct`) and the **Model Context Protocol (MCP)** over `stdio`. Employees can check availability, book rooms, get alternative room suggestions, and cancel bookings in plain English without double-booking.
+An AI-powered meeting room booking assistant built in Python using **NVIDIA NIM** (`nvidia/nemotron-3.5-lightning-30b-a3b`) and the **Model Context Protocol (MCP)** over `stdio`. Employees can check availability, book rooms, get alternative room suggestions, and cancel bookings in plain English without double-booking.
 
 ## Architecture
 
